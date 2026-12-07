@@ -1,0 +1,5 @@
+.venv/
+my_first_agent/.env
+my_first_agent/.adk/
+__pycache__/
+*.pyc
